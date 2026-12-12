@@ -86,6 +86,11 @@
       <td style="text-align: center; padding: 8px;">سیستم پرسش و پاسخ هوشمند اسناد فارسی با جستجوی هیبریدی و استناد به منابع</td>
       <td style="text-align: center; padding: 8px;"><a target="_blank" href="https://github.com/ariaesm/persian-rag">persian-rag</a></td>
     </tr>
+    <tr>
+      <td style="text-align: center; padding: 8px;">پِرکِ (perke)</td>
+      <td style="text-align: center; padding: 8px;">کتابخانه پایتون برای استخراج نظارت‌نشده کلیدواژه فارسی (۵ الگوریتم گراف‌محور) و رسم نمودارهای بومی راست‌به‌چپ</td>
+      <td style="text-align: center; padding: 8px;"><a target="_blank" href="https://github.com/alirezatheh/perke">perke</a></td>
+    </tr>
   </tbody>
 </table>
 
