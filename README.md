@@ -56,6 +56,11 @@
       <td style="text-align: center; padding: 8px;">ابزاری برای مدیریت تسک ها و کارها</td>
       <td style="text-align: center; padding: 8px;"><a target="_blank" href="https://github.com/shahriaarrr/tasky">Tasky</a></td>
     </tr>
+    <tr>
+      <td style="text-align: center; padding: 8px;">محاسبه‌گر کنکور کامپیوتر ۱۴۰۶</td>
+      <td style="text-align: center; padding: 8px;">کتابخانه و ابزار خط فرمان (Node.js و Python) محاسبهٔ میانگین وزنی کنکور ارشد کامپیوتر ۱۴۰۶</td>
+      <td style="text-align: center; padding: 8px;"><a target="_blank" href="https://github.com/Mrostami97/konkur-computer-rank-1406">konkur-computer-rank-1406</a></td>
+    </tr>
 </table>
 
 ---
