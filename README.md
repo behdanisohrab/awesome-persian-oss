@@ -45,6 +45,11 @@
       <td style="text-align: center; padding: 8px;">ابزاری برای ساده‌سازی کارها در GitHub Actions</td>
       <td style="text-align: center; padding: 8px;"><a target="_blank" href="https://github.com/lnxpy/pyaction">pyaction</a></td>
     </tr>
+    <tr>
+      <td style="text-align: center; padding: 8px;">بررسی HTML فارسی زنویرا</td>
+      <td style="text-align: center; padding: 8px;">ابزار خط فرمان برای بررسی ساختار HTML فارسی و راست‌به‌چپ با Node.js</td>
+      <td style="text-align: center; padding: 8px;"><a href="https://github.com/farzanni/zenviraa-persian-web-check">zenviraa-persian-web-check</a></td>
+    </tr>
   </tbody>
     <tr>
       <td style="text-align: center; padding: 8px;">پُست تِرَکر</td>
