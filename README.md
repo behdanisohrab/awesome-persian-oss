@@ -101,6 +101,11 @@
       <td style="text-align: center; padding: 8px;">کتابخانه پایتون برای استخراج نظارت‌نشده کلیدواژه فارسی (۵ الگوریتم گراف‌محور) و رسم نمودارهای بومی راست‌به‌چپ</td>
       <td style="text-align: center; padding: 8px;"><a target="_blank" href="https://github.com/alirezatheh/perke">perke</a></td>
     </tr>
+    <tr>
+      <td style="text-align: center; padding: 8px;">کتاب OCR</td>
+      <td style="text-align: center; padding: 8px;">نویسه‌خوان (OCR) فارسی برای کتاب‌های چاپی؛ تبدیل PDF و اسکن به EPUB، ورد، مارک‌داون و PDF جست‌وجوپذیر، روی CPU</td>
+      <td style="text-align: center; padding: 8px;"><a target="_blank" href="https://github.com/iw4p/ketab-ocr">ketab-ocr</a></td>
+    </tr>
   </tbody>
 </table>
 
