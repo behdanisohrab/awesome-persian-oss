@@ -325,6 +325,11 @@
       <td style="text-align: center; padding: 8px;">اسکریپت ساخت MTProto روی اوبونتو یا سنت‌او‌اس</td>
       <td style="text-align: center; padding: 8px;"><a href="https://github.com/HirbodBehnam/MTProtoProxyInstaller">MTProtoProxyInstaller</a></td>
     </tr>
+    <tr>
+      <td style="text-align: center; padding: 8px;">Proxy Workbench</td>
+      <td style="text-align: center; padding: 8px;">VPN و پروکسی رایگان و متن‌باز برای Windows، macOS، Linux و Android؛ بدون حساب کاربری، با بررسی اتصال روی دستگاه و سرورهای عمومی متعلق به اشخاص ثالث</td>
+      <td style="text-align: center; padding: 8px;"><a href="https://github.com/DavidVoitenko/proxy-workbench">Proxy Workbench</a></td>
+    </tr>
   </tbody>
 </table>
 
