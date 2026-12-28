@@ -101,6 +101,11 @@
       <td style="text-align: center; padding: 8px;">کتابخانه پایتون برای استخراج نظارت‌نشده کلیدواژه فارسی (۵ الگوریتم گراف‌محور) و رسم نمودارهای بومی راست‌به‌چپ</td>
       <td style="text-align: center; padding: 8px;"><a target="_blank" href="https://github.com/alirezatheh/perke">perke</a></td>
     </tr>
+    <tr>
+      <td style="text-align: center; padding: 8px;">ولتیپ با TinyASR</td>
+      <td style="text-align: center; padding: 8px;">فورک ولتیپ برای تایپ صوتی آفلاین فارسی و زبان‌های دیگر روی CPU، با پیش‌نمایش زنده، درج جمله هنگام مکث و قواعد اختیاری برای نیم‌فاصله، ی و ک و ارقام</td>
+      <td style="text-align: center; padding: 8px;"><a href="https://github.com/sma-abyar/voltip">مخزن پروژه</a> · <a href="https://sma-abyar.github.io/voltip/#download">دانلود</a></td>
+    </tr>
   </tbody>
 </table>
 
