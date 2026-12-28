@@ -102,9 +102,9 @@
       <td style="text-align: center; padding: 8px;"><a target="_blank" href="https://github.com/alirezatheh/perke">perke</a></td>
     </tr>
     <tr>
-      <td style="text-align: center; padding: 8px;">ولتیپ</td>
-      <td style="text-align: center; padding: 8px;">فورک Voltip برای تایپ صوتی آفلاین فارسی و انگلیسی با TinyASR در ویندوز، لینوکس و مک</td>
-      <td style="text-align: center; padding: 8px;"><a target="_blank" href="https://github.com/sma-abyar/voltip">Voltip</a></td>
+      <td style="text-align: center; padding: 8px;">ولتیپ با پشتیبانی از TinyASR</td>
+      <td style="text-align: center; padding: 8px;">ولتیپ را <a href="https://github.com/sunerpy/voltip">sunerpy و مشارکت‌کنندگان پروژه</a> ساخته‌اند. این فورک امکان افزودن مدل‌های TinyASR را برای تایپ صوتی آفلاین به فارسی و زبان‌های دیگر فراهم می‌کند.</td>
+      <td style="text-align: center; padding: 8px;"><a target="_blank" href="https://github.com/sma-abyar/voltip">کد فورک</a></td>
     </tr>
   </tbody>
 </table>
